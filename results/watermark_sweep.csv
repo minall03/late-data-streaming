@@ -1,0 +1,6 @@
+watermark,events_lost_pct,revenue_lost_pct,windows_exact_pct,wait_before_result_min,runtime_s
+1 minutes,0.648,0.656,9.4,6,47
+5 minutes,0.526,0.488,15.6,10,30
+10 minutes,0.405,0.391,19.3,15,28
+30 minutes,0.172,0.139,34.9,35,28
+2 hours,0.003,0.0,96.4,125,25
